@@ -14,8 +14,8 @@ Follow [@gardenfence@sunny.garden](https://sunny.garden/@gardenfence) for notifi
 
 ## The Blocklist
 
-**Last Updated**: 2026-11-22  
-**Block Count**: 138  
+**Last Updated**: 2026-11-29  
+**Block Count**: 140  
 
 ### Downloadable Files for Import
 
